@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portátiles</title>
+</head>
+<script>
+    function PortatilesHP(){
+        window.location.href = "https://www.hp.com/es-es/home.html?msockid=08f55fe4b3ef634331bd4918b254629b"
+    }
+    function PortatilesLenovo(){
+        window.location.href = "https://www.lenovo.com/es/es/d/sale/?msclkid=a4327f9b20ca1c10019715ba4e679e68&gclid=a4327f9b20ca1c10019715ba4e679e68&cid=es%3Asem%3Asdevnm&utm_medium=cpc&utm_campaign=B-ES-SEM-ROOT-PUBLIC-CCF-LF-%20Search%20-%20%5BRoot%5D&utm_term=lenovo&utm_content=Lenovo%20Exact%20-%20Intel&utm_source=bing&gclsrc=3p.ds&gad_source=7&gad_campaignid=21187962189"
+    }
+    function PortatilesGaiming(){
+        window.location.href = "https://www.pccomponentes.com/?s_kwcid=AL!14405!3!!e!!o!!pccomponentes&msclkid=38e837fd1c481fb5992c5ddc72d6f8da&utm_source=bing&utm_medium=cpc&utm_campaign=MC%20Pccomponentes%20-%20bing&utm_term=pccomponentes&utm_content=PcComponentes"
+    }
+</script>
+<body>
+    <h1>Portátiles</h1>
+    <br><br>
+    <p>La mayoria de portátiles que vas a poder encontrar de alta calidad de rendimiento y de precio son los siguientes</p>
+    <br><br>
+    <button onclick="PortatilesHP()">💻Portátiles HP</button><br><br><br><br>
+    <button onclick="PortatilesLenovo()">💻Portátiles Lenovo</button><br><br><br><br>
+    <button onclick="PortatilesGaiming()">💻Portátiles Gaiming</button><br><br><br><br>
+    <style>
+       @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    color:white;
+
+    background:linear-gradient(
+        -45deg,
+        #0f0c29,
+        #302b63,
+        #24243e,
+        #4a00e0
+    );
+
+    background-size:400% 400%;
+    animation:fondoAnimado 12s ease infinite;
+
+    overflow-x:hidden;
+}
+
+/* Fondo animado */
+
+@keyframes fondoAnimado{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Luces decorativas */
+
+body::before,
+body::after{
+    content:"";
+    position:fixed;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+body::before{
+    background:#00ffff;
+    top:-150px;
+    left:-150px;
+    animation:mover1 10s infinite alternate;
+}
+
+body::after{
+    background:#7b2cff;
+    bottom:-150px;
+    right:-150px;
+    animation:mover2 10s infinite alternate;
+}
+
+@keyframes mover1{
+    from{transform:translate(0);}
+    to{transform:translate(150px,100px);}
+}
+
+@keyframes mover2{
+    from{transform:translate(0);}
+    to{transform:translate(-150px,-100px);}
+}
+
+/* Título */
+
+h1{
+    font-size:4rem;
+    margin-bottom:30px;
+    text-transform:uppercase;
+    letter-spacing:5px;
+
+    background:linear-gradient(
+        90deg,
+        #00ffff,
+        #ffffff,
+        #a855f7,
+        #00ffff
+    );
+
+    background-size:300%;
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:tituloBrillo 5s linear infinite;
+}
+
+@keyframes tituloBrillo{
+    from{
+        background-position:0%;
+    }
+    to{
+        background-position:300%;
+    }
+}
+
+/* Descripción */
+
+p{
+    max-width:900px;
+    padding:25px;
+    margin-bottom:50px;
+
+    font-size:1.2rem;
+    line-height:1.8;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    box-shadow:
+    0 0 20px rgba(0,255,255,.15);
+}
+
+/* Botones */
+
+button{
+    width:340px;
+    height:80px;
+
+    border:none;
+    border-radius:20px;
+
+    cursor:pointer;
+
+    font-size:1.2rem;
+    font-weight:bold;
+
+    color:white;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    position:relative;
+    overflow:hidden;
+
+    transition:.4s ease;
+}
+
+/* Reflejo animado */
+
+button::before{
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-120%;
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.4),
+        transparent
+    );
+
+    transition:.8s;
+}
+
+button:hover::before{
+    left:120%;
+}
+
+/* Hover */
+
+button:hover{
+    transform:
+    translateY(-8px)
+    scale(1.05);
+
+    background:rgba(0,255,255,.15);
+
+    box-shadow:
+    0 0 20px #00ffff,
+    0 0 40px #00ffff,
+    0 0 80px #00ffff;
+}
+
+button:active{
+    transform:scale(.95);
+}
+
+/* Efecto flotante */
+
+button{
+    animation:flotar 3s ease-in-out infinite;
+}
+
+@keyframes flotar{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+    </style>
+</body>
+</html>

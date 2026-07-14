@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+</head>
+<body>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script>
+       function Moviles(){
+           swal("Redirigiendo al apartado de los móviles de nuestra empresa");
+           setTimeout(() => {
+               window.location.href = "moviles.html"
+           }, 4000)
+       }
+       function Ordenadores(){
+           swal("Redirigiendo al apartado de los ordenadores de nuestra empresa");
+           setTimeout(() => {
+               window.location.href = "ordenadores.html"
+           }, 2000)
+       }
+       function Portatiles(){
+           swal("Redirigiendo al apartado de los portátiles de nuestra empresa");
+           setTimeout(() => {
+               window.location.href = "Portatiles.html"
+           }, 2000)
+       }
+       function SoporteTecnico(){
+           swal("Redirigiendo al apartado de soporte técnico de nuestra empresa");
+           setTimeout(() => {
+               window.location.href = "Soporte-Tecnico.html"
+           }, 2000)
+       }
+       function Accesorios(){
+           swal("Redirigiendo al apartado de accesorios de nuestra empresa");
+           setTimeout(() => {
+               window.location.href = "Accesorios.html"
+           }, 2000)
+       }
+       function Proximamente(){
+          swal("Redirigiendo al apartado para pertenecer a nuestro equipo");
+          setTimeout(() => {
+               window.location.href = "Proximamente.html"
+           }, 2000)
+       }
+       function TiendasEspanolas(){
+           swal("Redirigiendo al apartado de tiendas españolas");
+           setTimeout(() => {
+               window.location.href = "Tiendas.html"
+           }, 2000)
+       }
+       function Extras(){
+           swal("Redirigiendo al apartado de extras");
+           setTimeout(() => {
+               window.location.href = "Extra.html"
+           }, 2000)
+       }
+         
+
+    
+
+    </script>
+    <h1>Magixon Informatic</h1>
+    <br><br>
+    <div class="menu">
+    <button onclick="Moviles()">📱 Móviles</button>
+    <button onclick="Ordenadores()">🖥️ Ordenadores</button>
+    <button onclick="Portatiles()">💻 Portátiles</button>
+    <button onclick="SoporteTecnico()">🛠️ Soporte Técnico</button>
+    <button onclick="Accesorios()">🎧 Accesorios</button>
+    <button onclick="Proximamente()">🚀 ¡Únete a nosotros!</button>
+    <button onclick="TiendasEspanolas()">🏪 Tiendas Españolas</button>
+    <button onclick="Extras()">✨ Extras</button>
+    </div>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <h5>© Toda la pagina y sus proyectos tienen derecho de autor aunque el codigo este abierto, se recuerda para que no se copie el codigo fuente ni que se utilice para un proyecto sin la aprobación del programador de la pagina. ©</h5>
+    <style>
+       /* Importar fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    text-align:center;
+    background: linear-gradient(
+        -45deg,
+        #0f0c29,
+        #302b63,
+        #24243e,
+        #00c6ff
+    );
+    background-size:400% 400%;
+    animation:fondoAnimado 12s ease infinite;
+    color:white;
+    overflow-x:hidden;
+    padding:30px;
+}
+
+/* Fondo animado */
+@keyframes fondoAnimado{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+/* Título */
+h1{
+    margin-top:20px;
+    font-size:4rem;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:5px;
+    background:linear-gradient(
+        90deg,
+        #00ffff,
+        #00ff88,
+        #ffffff,
+        #00ffff
+    );
+    background-size:300%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:brilloTitulo 5s linear infinite;
+    text-shadow:0 0 20px rgba(0,255,255,.5);
+}
+
+/* Animación del título */
+@keyframes brilloTitulo{
+    0%{
+        background-position:0%;
+    }
+    100%{
+        background-position:300%;
+    }
+}
+
+/* Botones futuristas */
+button{
+    width:320px;
+    height:70px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:1.2rem;
+    font-weight:bold;
+    color:white;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.2);
+    transition:all .4s ease;
+    position:relative;
+    overflow:hidden;
+    box-shadow:
+        0 0 15px rgba(0,255,255,.2),
+        0 0 30px rgba(0,255,255,.1);
+}
+
+/* Efecto brillante */
+button::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.4),
+        transparent
+    );
+    transition:.7s;
+}
+
+button:hover::before{
+    left:120%;
+}
+
+button:hover{
+    transform:
+        translateY(-8px)
+        scale(1.05);
+    background:rgba(0,255,255,.15);
+    box-shadow:
+        0 0 25px #00ffff,
+        0 0 50px #00ffff,
+        0 0 100px #00ffff;
+}
+
+button:active{
+    transform:scale(0.95);
+}
+
+/* Copyright */
+h5{
+    margin-top:80px;
+    max-width:900px;
+    padding:20px;
+    color:rgba(255,255,255,.7);
+    font-weight:300;
+    line-height:1.7;
+}
+
+/* Partículas flotantes */
+body::before,
+body::after{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+body::before{
+    background:#00ffff;
+    top:-150px;
+    left:-150px;
+    animation:mover1 10s infinite alternate;
+}
+
+body::after{
+    background:#ff00ff;
+    bottom:-150px;
+    right:-150px;
+    animation:mover2 10s infinite alternate;
+}
+
+@keyframes mover1{
+    from{
+        transform:translate(0,0);
+    }
+    to{
+        transform:translate(150px,100px);
+    }
+}
+
+@keyframes mover2{
+    from{
+        transform:translate(0,0);
+    }
+    to{
+        transform:translate(-150px,-100px);
+    }
+}
+    </style>
+
+</body>
+</html>

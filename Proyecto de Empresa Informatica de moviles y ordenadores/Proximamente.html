@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magixon IA</title>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+    <h1>Magixon IA</h1>
+    <br><br>
+    <p>Se buscan programadores de IA para poder desarrollar una de las mejores IAS para ayudar a programar.</p>
+    <br><br>
+    <h2>Requisitos</h2>
+    <ul>
+        <li>Ser mayor de 18 años de edad</li>
+        <li>Saber sobre conocimiento de programación de Python</li>
+        <li>Tener un portafolios que tienes que mandar en el formulario</li>
+        <li>Saber trabajar en equipo</li>
+        <li>Poder ayudar en la empresa</li>
+    </ul>
+    <br><br>
+    <h2>Que ofrecemos</h2>
+    <ul>
+        <li>Salario competitivo</li>
+        <li>Oportunidades de crecimiento profesional</li>
+        <li>Cursos gratuitos de programación</li>
+        <li>Un ambiente de trabajo colaborativo</li>
+        <li>Flexibilidad horaria</li>
+        <li>Posibilidad de trabajar de forma remota</li>
+        <li>Participar en proyectos innovadores de IA</li>
+        <li>Beneficios adicionales como seguro de salud y días de vacaciones</li>
+    </ul>
+    <br><br>
+    <h2>Proyectos futuros de Magixon IA</h2>
+    <ul>
+        <li>Desarrollo de una IA para ayudar a programar</li>
+        <li>Desarrollo de una IA multifunciones para las mejores tareas con propia base de datos de conocimientos</li>
+        <li>Desarrollo de propios dispositivos moviles con IA integradas</li>
+        <li>Desarrollo de una IA para ayudar a los programadores a crear videojuegos</li>
+        <li>Desarrollo de una IA para ayudar a los programadores a crear aplicaciones</li>
+        <li>Desarrollo de una IA para ayudar a los programadores a crear paginas web</li>
+        <li>Desarrollo de una empresa de hardware de robots inteligentes de IA con proposito de ayudar</li>
+    </ul>
+    <br><br>
+    <h2>Rellene la solicitud de empleo</h2>
+    <form onsubmit="botonEnviarFormulario(event)">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <br><br>
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" required>
+        <br><br>
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="portafolios">Portafolios:</label>
+        <input type="text" id="portafolios" name="portafolios" required>
+        <br><br>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" required>
+        <br><br>
+        <label for="equipo">¿Sabes trabajar en equipo?</label>
+        <input type="checkbox" id="equipo" name="equipo">
+        <br><br>
+    
+        <button type="submit">Enviar solicitud</button>
+</form>
+
+<p>Formularios enviados: <span id="contador">0</span></p>
+
+<br><br>
+<button onclick="window.location.href='pagina-inicio.html'">Volver al Inicio</button>
+<br><br>
+
+<h5>© Toda la pagina y sus proyectos tienen derecho de autor aunque el codigo este abierto, se recuerda para que no se copie el codigo fuente ni que se utilice para un proyecto sin la aprobación del programador de la pagina. ©</h5>
+    
+<script>
+    let numeroFormulariosEnviados = 0;
+
+    function botonEnviarFormulario(event) {
+        event.preventDefault(); // Evita que se recargue la página
+
+        numeroFormulariosEnviados++;
+
+        document.getElementById("contador").textContent =
+            numeroFormulariosEnviados;
+
+        swal("Formulario enviado. Recuerde que se avisará por correo electrónico. ¡Mucha suerte y gracias!");
+    }
+</script>
+
+<style>
+   /* Fondo futurista IA */
+body{
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+
+    background: linear-gradient(-45deg,#020617,#071224,#0b1f3a,#020617);
+    background-size: 400% 400%;
+    animation: fondoIA 15s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes fondoIA{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Luces de fondo */
+body::before,
+body::after{
+    content:"";
+    position:fixed;
+    width:400px;
+    height:400px;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+body::before{
+    background:#00e5ff;
+    top:-150px;
+    left:-100px;
+}
+
+body::after{
+    background:#0066ff;
+    bottom:-150px;
+    right:-100px;
+}
+
+/* Título principal */
+h1{
+    font-size:4rem;
+    text-transform:uppercase;
+    letter-spacing:4px;
+
+    text-shadow:
+        0 0 10px #00e5ff,
+        0 0 20px #00e5ff,
+        0 0 40px #00e5ff;
+
+    animation: brilloIA 3s infinite alternate;
+}
+
+@keyframes brilloIA{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.04);
+    }
+}
+
+/* Subtítulos */
+h2{
+    max-width: 900px;
+    margin: 30px auto;
+
+    padding: 15px;
+
+    border-radius: 15px;
+
+    background: linear-gradient(90deg,#00e5ff,#0066ff);
+
+    box-shadow:
+        0 0 15px rgba(0,229,255,.5),
+        0 0 30px rgba(0,102,255,.3);
+
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Párrafos */
+p{
+    max-width:900px;
+    margin:auto;
+    font-size:1.15rem;
+    line-height:1.8;
+    color:#d8ecff;
+}
+
+/* Tarjetas */
+ul{
+    list-style:none;
+
+    width:80%;
+    max-width:900px;
+
+    margin:25px auto;
+    padding:30px;
+
+    background:rgba(255,255,255,.07);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    box-shadow:
+        0 0 20px rgba(0,229,255,.15);
+
+    transition:.4s;
+}
+
+ul:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,.4),
+        0 0 45px rgba(0,102,255,.25);
+}
+
+/* Elementos de lista */
+li{
+    padding:12px;
+    margin:10px 0;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.04);
+
+    transition:.3s;
+}
+
+li:hover{
+    transform:translateX(10px);
+
+    background:rgba(0,229,255,.15);
+
+    box-shadow:
+        0 0 15px rgba(0,229,255,.4);
+}
+
+/* Formulario */
+form{
+    width:80%;
+    max-width:700px;
+
+    margin:40px auto;
+    padding:35px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 0 25px rgba(0,229,255,.2);
+}
+
+/* Etiquetas */
+label{
+    display:block;
+    margin-bottom:8px;
+    margin-top:15px;
+    font-weight:bold;
+    color:#eaf7ff;
+}
+
+/* Campos */
+input[type="text"],
+input[type="email"],
+input[type="number"]{
+    width:80%;
+    padding:12px;
+
+    border:none;
+    border-radius:12px;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+    font-size:1rem;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input:focus{
+    box-shadow:
+        0 0 15px #00e5ff;
+}
+
+/* Checkbox */
+input[type="checkbox"]{
+    transform:scale(1.5);
+    cursor:pointer;
+}
+
+/* Botones */
+button{
+    margin-top:20px;
+
+    padding:15px 35px;
+
+    border:none;
+    border-radius:50px;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:linear-gradient(135deg,#00e5ff,#0066ff);
+
+    box-shadow:
+        0 0 15px #00e5ff,
+        0 0 30px rgba(0,102,255,.4);
+
+    transition:.4s;
+}
+
+button:hover{
+    transform:scale(1.08);
+
+    box-shadow:
+        0 0 25px #00e5ff,
+        0 0 50px #0066ff;
+}
+
+/* Contador */
+#contador{
+    font-size:1.4rem;
+    font-weight:bold;
+    color:#00e5ff;
+
+    text-shadow:
+        0 0 10px #00e5ff;
+}
+
+/* Copyright */
+h5{
+    margin-top:70px;
+    color:#b6cfff;
+    opacity:.8;
+}
+</style>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accesorios</title>
+</head>
+<body>
+    <h1>Accesorios</h1>
+    <P>Dentro de Magixon Informatic indispensables para el poder disfrutar al maximó tu dispostivios son los siguientes:</P>
+    <ul>
+        <h2>Accesorios para móviles</h2>
+        <li>Fundas</li>
+        <li>Protectores de pantalla</li>
+        <li>Cargadores</li>
+        <li>Auriculares</li>
+        <li>Soportes para coche</li>
+        <li>localizador portátil</li>
+    </ul>
+    <ul>
+        <h2>Accesorios para portátiles</h2>
+        <li>Maletines de portátiles para fundas</li>
+        <li>Ratones inalámbricos</li>
+        <li>Teclados inalámbricos</li>
+        <li>Discos duros externos</li>
+        <li>Memorias USB</li>
+        <li>Soportes para portátiles</li>
+    </ul>
+    <ul>
+        <h2>Accesorios para ordenadores de torre</h2>
+        <li>Monitores</li>
+        <li>Teclados</li>
+        <li>Ratones</li>
+        <li>Altavoces</li>
+        <li>Webcams</li>
+        <li>Impresoras</li>
+        <li>Escáneres</li>
+        <li>Discos duros externos</li>
+        <li>Memorias USB</li>
+    </ul>
+    <button onclick="window.location.href='pagina-inicio.html'">Volver a la página de inicio</button>
+    <br><br><br><br><br><br><br><br><br><br><br>
+    <h5>© Toda la pagina y sus proyectos tienen derecho de autor aunque el codigo este abierto, se recuerda para que no se copie el codigo fuente ni que se utilice para un proyecto sin la aprobación del programador de la pagina. ©</h5>
+    
+    <style>
+    /* Fondo animado futurista */
+body{
+    margin: 0;
+    padding: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: white;
+    background: linear-gradient(-45deg, #050816, #0b1026, #15193d, #090b18);
+    background-size: 400% 400%;
+    animation: fondoAnimado 12s ease infinite;
+    overflow-x: hidden;
+}
+
+@keyframes fondoAnimado{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Efectos de luces */
+body::before,
+body::after{
+    content: "";
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -1;
+}
+
+body::before{
+    background: #00bfff;
+    top: -100px;
+    left: -100px;
+}
+
+body::after{
+    background: #7a5cff;
+    bottom: -100px;
+    right: -100px;
+}
+
+/* Título principal */
+h1{
+    font-size: 4rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    text-shadow:
+        0 0 10px #00bfff,
+        0 0 20px #00bfff,
+        0 0 40px #7a5cff;
+    animation: brilloTitulo 3s infinite alternate;
+}
+
+@keyframes brilloTitulo{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.03);
+    }
+}
+
+/* Texto introductorio */
+p{
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 40px;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #d8e6ff;
+}
+
+/* Tarjetas de categorías */
+ul{
+    list-style: none;
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 30px;
+
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 25px;
+
+    box-shadow:
+        0 0 20px rgba(0,191,255,0.3),
+        0 0 40px rgba(122,92,255,0.15);
+
+    transition: 0.4s;
+}
+
+ul:hover{
+    transform: translateY(-8px);
+    box-shadow:
+        0 0 25px rgba(0,191,255,0.5),
+        0 0 50px rgba(122,92,255,0.3);
+}
+
+/* Subtítulos */
+h2{
+    background: linear-gradient(90deg,#00bfff,#7a5cff);
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    box-shadow: 0 0 20px rgba(0,191,255,0.4);
+}
+
+/* Elementos de lista */
+li{
+    padding: 12px;
+    margin: 10px 0;
+    font-size: 1.1rem;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    transition: 0.3s;
+}
+
+li:hover{
+    transform: translateX(10px);
+    background: rgba(0,191,255,0.15);
+    box-shadow: 0 0 15px rgba(0,191,255,0.4);
+}
+
+/* Botón principal */
+button{
+    margin-top: 30px;
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+
+    background: linear-gradient(135deg,#00bfff,#7a5cff);
+    box-shadow:
+        0 0 15px #00bfff,
+        0 0 30px rgba(122,92,255,0.5);
+
+    transition: 0.4s;
+}
+
+button:hover{
+    transform: scale(1.08);
+    box-shadow:
+        0 0 25px #00bfff,
+        0 0 50px #7a5cff;
+}
+
+/* Copyright */
+h5{
+    margin-top: 80px;
+    color: #b8c8ff;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+</style>

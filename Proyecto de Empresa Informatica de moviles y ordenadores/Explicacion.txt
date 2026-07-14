@@ -1,0 +1,15 @@
+Este proyecto es para una empresa de creación de dispositivos informaticos de moviles y ordenadores:
+
+La pagina debe de contener lo siguiente:
+
+   1. Inicio
+   2. Apartado de moviles
+   3. Apartado de  ordenadores
+   4. Apartado de portatiles
+   5. Soporte tecnico (debe de poder mandar solicitudes)
+   6. Accesorios
+   7. Proximamente...
+   8. Tiendas en España
+   9. Información secundaria
+
+La pagina tiene que ser lo más profesional posible

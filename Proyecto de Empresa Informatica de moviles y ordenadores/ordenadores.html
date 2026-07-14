@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ordenadores</title>
+</head>
+<script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script>
+        function MontaTuOrdenadorPersonalizado(){
+            setTimeout(1000)
+            swal("¡Rellene el formulario para montar su ordenador personalizado porfavor, gracias!")
+            
+        }
+    </script>
+<body>
+    <h1>Apartado de Ordenadores</h1>
+    <p>Dentro de este apartado encontrarás el apartado de ordenadores.</p>
+    <button onclick="MontaTuOrdenadorPersonalizado()">¡Monta tu ordenador personalizado!</button>
+    <br><br><br><br>
+    <h2>Formulario para Personalización de tu ordenador</h2>
+    <form id="formularioPC">
+        <label for="torre">¿Quieres una torre personalizada?</label>
+        <input type="checkbox" id="torre" name="torre">
+        <div id="tematica-container" style="display: none; margin-top: 10px;">
+    <label for="tematica">Temática deseada:</label>
+    <input type="text" id="tematica" name="tematica" placeholder="Escribe la temática">
+</div>
+<br>
+<script>
+    const checkbox = document.getElementById("torre");
+    const tematicaContainer = document.getElementById("tematica-container");
+
+    checkbox.addEventListener("change", function() {
+        if (this.checked) {
+            tematicaContainer.style.display = "block";
+        } else {
+            tematicaContainer.style.display = "none";
+        }
+    });
+    document.getElementById("formularioPC").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    swal({
+        title: "¡Solicitud enviada!",
+        text: "Hemos recibido la configuración de tu ordenador personalizado.",
+        icon: "success",
+        button: "Aceptar"
+    });
+});
+
+    function formularioEnviado() {
+        swal({
+            title: "¡Solicitud enviada!",
+            text: "Hemos recibido la configuración de tu ordenador personalizado.",
+            icon: "success",
+            button: "Aceptar"
+        });
+    }
+</script>
+        <br><br>
+        <!-- Apartado Memoria RAM-->
+        <label for="ram">¿Cuánta RAM quieres tener?</label>
+        <select name="ram" id="ram">
+            <option></option>
+            <option value="16gb">16GB</option>
+            <option value="32gb">32GB</option>
+            <option value="64gb">64GB</option>
+            <option value="+64gb">+64GB</option>
+        </select>
+        <br><br><br>
+        <!-- Apartado CPU-->
+         <label for="cpu">¿Qué CPU quieres tener?</label>
+         <select name="cpu" id="cpu">
+            <option></option>
+            <option value="AMD-bajo">Bajo recursos de AMD</option>
+            <option value="AMD-altos">Altos recursos de AMD</option>
+            <option value="Intel-bajo">Bajo recursos de Intel</option>
+            <option value="Intel-altos">Altos recursos de Intel</option>
+         </select>
+         <br><br><br>
+        <!-- Apartado Memoria SSD-->
+         <label for="SSD">¿Cuanto espacio quieres tener en tu ordenador?</label>
+         <select name="SSD" id="SSD">
+            <option></option>
+            <option value="1TB">1TB</option>
+            <option value="2TB">2TB</option>
+            <option value="4TB">4TB</option>
+            <option value="+4TB">+4TB</option>
+         </select>
+         <br><br><br>
+        <!-- Apartado Tarjeta Gráfica-->
+         <label for="GPU">¿Qué tarjeta gráfica quieres tener?</label>
+         <select name="gpu" id="GPU">
+            <option></option>
+            <option value="NVIDIA-Potente">NVIDIA Potente</option>
+            <option value="AMD-Potente">AMD Potente</option>
+            <option value="NVIDIA-bajo">NVIDIA Gama Baja</option>
+            <option value="AMD-bajo">AMD Gama Baja</option>
+
+         </select>
+    </form>
+    <br><br>
+    <button type="submit" class="btn-enviar" onclick="formularioEnviado()">Enviar solicitud</button>
+    <br><br>
+    <button onclick="window.location.href='pagina-inicio.html'">Volver al Inicio</button>
+    <br><br>
+
+    <h5>© Toda la pagina y sus proyectos tienen derecho de autor aunque el codigo este abierto, se recuerda para que no se copie el codigo fuente ni que se utilice para un proyecto sin la aprobación del programador de la pagina. ©</h5>
+    
+
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:40px;
+    text-align:center;
+    color:white;
+
+    background:linear-gradient(
+        -45deg,
+        #020024,
+        #090979,
+        #00d4ff,
+        #1b1b2f
+    );
+
+    background-size:400% 400%;
+    animation:fondoAnimado 12s ease infinite;
+}
+
+/* Fondo animado */
+
+@keyframes fondoAnimado{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Luces */
+
+body::before,
+body::after{
+    content:"";
+    position:fixed;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+body::before{
+    background:#00ffff;
+    top:-150px;
+    left:-150px;
+    animation:mover1 8s infinite alternate;
+}
+
+body::after{
+    background:#0066ff;
+    bottom:-150px;
+    right:-150px;
+    animation:mover2 8s infinite alternate;
+}
+
+@keyframes mover1{
+    from{transform:translate(0);}
+    to{transform:translate(150px,100px);}
+}
+
+@keyframes mover2{
+    from{transform:translate(0);}
+    to{transform:translate(-150px,-100px);}
+}
+
+/* TITULOS */
+
+h1{
+    font-size:4rem;
+    margin-bottom:20px;
+    text-transform:uppercase;
+    letter-spacing:4px;
+
+    background:linear-gradient(
+        90deg,
+        #00ffff,
+        #ffffff,
+        #00d4ff,
+        #00ffff
+    );
+
+    background-size:300%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    animation:tituloBrillo 5s linear infinite;
+}
+
+h2{
+    margin-top:40px;
+    margin-bottom:30px;
+    font-size:2rem;
+    color:#00ffff;
+}
+
+@keyframes tituloBrillo{
+    from{
+        background-position:0%;
+    }
+    to{
+        background-position:300%;
+    }
+}
+
+/* TEXTO */
+
+p{
+    max-width:900px;
+    margin:auto;
+    margin-bottom:40px;
+    font-size:1.1rem;
+    line-height:1.8;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+
+    border-radius:20px;
+    padding:25px;
+
+    border:1px solid rgba(255,255,255,.15);
+}
+
+/* FORMULARIO */
+
+form{
+    max-width:850px;
+    margin:auto;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+
+    padding:40px;
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    box-shadow:
+    0 0 25px rgba(0,255,255,.15);
+}
+
+label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:600;
+    color:#ffffff;
+}
+
+/* SELECTS */
+
+select,
+input[type="text"]{
+    width:80%;
+    max-width:450px;
+
+    padding:15px;
+
+    border:none;
+    outline:none;
+
+    border-radius:15px;
+
+    color:rgb(63, 60, 54);
+
+    background:rgba(255,255,255,.12);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    font-size:1rem;
+
+    transition:.3s;
+}
+
+select:hover,
+input[type="text"]:hover{
+    border-color:#00ffff;
+}
+
+select:focus,
+input[type="text"]:focus{
+    box-shadow:0 0 20px #00ffff;
+}
+
+/* CHECKBOX */
+
+input[type="checkbox"]{
+    transform:scale(1.5);
+    cursor:pointer;
+}
+
+/* BOTONES */
+
+button{
+    width:350px;
+    height:75px;
+
+    border:none;
+    border-radius:20px;
+
+    color:white;
+    font-size:1.1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    transition:.4s;
+
+    position:relative;
+    overflow:hidden;
+}
+
+/* Brillo */
+
+button::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.4),
+        transparent
+    );
+
+    transition:.8s;
+}
+
+button:hover::before{
+    left:120%;
+}
+
+button:hover{
+    transform:
+    translateY(-8px)
+    scale(1.04);
+
+    box-shadow:
+    0 0 20px #00ffff,
+    0 0 40px #00ffff,
+    0 0 80px #00ffff;
+}
+
+button:active{
+    transform:scale(.95);
+}
+
+/* Botón enviar */
+
+.btn-enviar{
+    background:linear-gradient(
+        45deg,
+        #00c853,
+        #00e676
+    );
+}
+
+/* Botón volver */
+
+button:last-of-type{
+    background:linear-gradient(
+        45deg,
+        #ff6f00,
+        #ff9800
+    );
+}
+
+/* Copyright */
+
+h5{
+    margin-top:80px;
+    padding:25px;
+
+    max-width:1000px;
+    margin-left:auto;
+    margin-right:auto;
+
+    color:rgba(255,255,255,.7);
+
+    background:rgba(255,255,255,.05);
+
+    border-radius:15px;
+
+    line-height:1.8;
+}
+    </style>
+</body>
+</html>
