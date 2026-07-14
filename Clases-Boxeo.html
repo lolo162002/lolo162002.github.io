@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases De Boxeo</title>
+</head>
+  <style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+nav a,
+nav a2{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a2:hover{
+    color: #38bdf8;
+}
+
+/* TÍTULOS */
+h1{
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+h2{
+    margin: 20px 0 15px;
+    color: #38bdf8;
+}
+
+p{
+    max-width: 800px;
+    margin: 0 auto 25px auto;
+    color: #cbd5e1;
+}
+
+.p2{
+    max-width: 800px;
+    margin: 0 auto 25px auto;
+    color: #cbd5e1;
+}
+
+/* BOTONES */
+button{
+    display: block;
+    margin: 15px auto;
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    min-width: 280px;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(56,189,248,0.3);
+}
+
+/* FORMULARIOS */
+form{
+    max-width: 700px;
+    margin: 20px auto;
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background: #1e293b;
+    color: white;
+    margin-bottom: 15px;
+}
+
+input:focus,
+select:focus{
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56,189,248,0.3);
+}
+
+/* AUTORIZACIÓN PADRES */
+#autorizacionPadres{
+    background: rgba(255,255,255,0.03);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* PLANES */
+
+.clases-boxeo{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.plan{
+    background: rgba(255,255,255,0.05);
+    width: 330px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.clases-boxeo:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(56,189,248,0.15);
+}
+
+.clases-boxeo h2{
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.clases-boxeo ul{
+    list-style: none;
+}
+
+.clases-boxeo li{
+    color: #cbd5e1;
+    margin-bottom: 12px;
+    padding-left: 5px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button{
+        width: 90%;
+        min-width: auto;
+    }
+
+    .planes{
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+    </style>
+<body>
+
+    <script>
+      
+    </script>
+    <nav>
+        <a href="inicio.html">🏠Inicio</a>
+        <a href="Planes.html">💸Planes</a>
+        <a href="Ubicaciones.html">📍Ubicaciones</a>
+        <a href="Clases-Funcionamiento.html">🏫Clases de Funcionamiento</a>
+        <a2 href="Clases-Boxeo.html">🥊Clases de Boxeo</a2>
+        <a href="Informacion-maquinas.html">📋Información de las maquinas📋</a>
+    </nav>
+
+    <h1>Clases de Boxeo</h1>
+    <p>Las clases de boxeo tiene diferentes horarios en los que te tienes que apuntar con mínimo una hora de antelación de las clases y solo si hay huecos.</p>
+
+        <section class="clases-boxeo">
+
+        <div class="clases-boxeo">
+            <h2>Entrenos de boxeo </h2>
+            <p2>
+                ✔ Clases 4 veces semanales de boxeo <br>
+                ✔ Rellenos de agua infinitos <br>
+                ✔ Pre-entreno para todos los meses que estes apuntados <br>
+                ✔ Plan de dietas para en comparativa del gasto que vas a tener para perder grasa y ganar musculo <br>
+                ✔ Fotos semanales para que se valla viendo el cambio <br>
+                ✔ Acceso premium en la pagina para poder hablar con el entrenador <br> 
+                ✔ Guantes, vendas y casco personalizado para el entrenamiento <br><br><br><br>
+
+                <p3>AVISO: Todo lo que se de por  las clases si se desapunta se tendrá que devolver sin ningún daño.</p3>
+            </p2>
+        </div>
+  
+    </section>
+</body>
+</html>

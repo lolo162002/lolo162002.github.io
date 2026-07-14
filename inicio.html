@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYM Extremo</title>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+    <script>
+        
+        function Mandartealosplanes(){
+            swal("¡Mira nuestros planes!")
+            setTimeout(() => {
+                window.location.href="Planes.html"
+            }, 1000);
+        }
+        function Mandartealaubicacion(){
+            swal("¿Donde puedes encontrarnos?")
+            setTimeout(() => {
+                window.location.href="Ubicaciones.html"
+            }, 1000);
+        }
+        function Mandarteaclasesdefuncionamiento(){
+            swal("¿Quieres apuntarte a las clases de funcionamiento?")
+            setTimeout(() => {
+                window.location.href="Clases-Funcionamiento.html"
+            }, 1000);
+        }
+        function Mandartealasclasesdeboxeo(){
+            swal("¿Quieres apuntarte a las clases de boxeo?")
+            setTimeout(() => {
+                window.location.href="Clases-Boxeo.html"
+            }, 1000);
+        }
+        function Mandarteainformaciondemaquinas(){
+            swal("¿Quieres ver la información de las maquinas?")
+            setTimeout(()  => {
+                window.location.href="Informacion-maquinas.html"
+            }, 1000)
+        }
+        
+        const edadInput = document.getElementById("Edad");
+    const autorizacion = document.getElementById("autorizacionPadres");
+
+    edadInput.addEventListener("input", function() {
+        const edad = parseInt(edadInput.value);
+
+        if (edad < 18) {
+            autorizacion.style.display = "block";
+        } else {
+            autorizacion.style.display = "none";
+        }
+    });
+     
+    function Miralosplanes(){
+        swal("¡Mira los Planes!")
+        setTimeout(() => {
+            window.location.href="Planes.html"
+        }, 500)
+    }
+    
+    </script>
+    <nav>
+        <a2 href="inicio.html">🏠Inicio</a2>
+        <a href="Planes.html">💸Planes</a>
+        <a href="Ubicaciones.html">📍Ubicaciones</a>
+        <a href="Clases-Funcionamiento.html">🏫Clases de Funcionamiento</a>
+        <a href="Clases-Boxeo.html">🥊Clases de Boxeo</a>
+        <a href="Informacion-maquinas.html">📋Información de las maquinas📋</a>
+    </nav>
+    <h1>GYM Extremo</h1>
+    <p>Bienveido a el  GYM Extremo en el que tienes todo tipo de maquinas, clases y profesionales que te ayudaran en tu proceso de cambio físico.</p>
+
+    <h2>¡Dale click para ver cualquier sección!</h2>
+        <button onclick="Mandartealosplanes()">💸Planes💸</button>
+        <button onclick="Mandartealaubicacion()">📍Ubicación📍</button>
+        <button onclick="Mandarteaclasesdefuncionamiento()">🏫Clases de Funcionamiento🏫</button>
+        <button onclick="Mandartealasclasesdeboxeo()">🥊Clases de boxeo🥊</button>
+        <button onclick="Mandarteainformaciondemaquinas()">📋Información de las maquinas📋</button>
+    
+    <br><br>
+    <h2>¡Información de lo necesario para inscribirse!</h2>
+    <form>
+        <label>Nombre Completo:</label>
+        <input type="text" id="NombreCompleto">
+        <br><br>
+         <label>Edad:</label>
+    <input type="number" id="Edad">
+
+    <br><br>
+
+    <div id="autorizacionPadres" style="display:none;">
+        <label>Autorización de los padres:</label>
+        <input type="text" placeholder="Nombre del padre/madre o tutor">
+    </div>
+    <div id="autorizacionPadres" style="display:none;">
+    <label>Autorización de los padres:</label>
+    <input type="text" id="campoAutorizacion">
+</div>
+
+      <label>Fecha de nacimiento:</label>
+      <input type="date" id="Fecha-Nacimiento">
+      <br><br>
+      <label>Objetivo:</label>
+      <input type="text" id="Objetivos">
+      <br><br>
+      <label>Plan Deseado:</label>
+      <select name="cpu" id="cpu">
+            <option></option>
+            <option value="Plan-Basico">💵Plan Basico</option>
+            <option value="Plan-Premium1">🪙Plan Premium</option>
+            <option value="Plan-Cambio">💪Plan Cambio Físico</option>
+       </select>
+      
+    </form>
+    <br>
+    <button onclick="Miralosplanes()">Mira los planes</button>
+    
+
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+nav a,
+nav a2{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a2:hover{
+    color: #38bdf8;
+}
+
+/* TÍTULOS */
+h1{
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+h2{
+    margin: 30px 0 15px;
+    color: #38bdf8;
+}
+
+p{
+    max-width: 800px;
+    margin: 0 auto 25px auto;
+    color: #cbd5e1;
+}
+
+/* BOTONES CENTRADOS */
+button{
+    display: block;
+    margin: 15px auto;
+    background: linear-gradient(135deg, #38bdf8, #2563eb);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    min-width: 280px;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(56,189,248,0.3);
+}
+
+/* FORMULARIO */
+form{
+    max-width: 700px;
+    margin: 20px auto;
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background: #1e293b;
+    color: white;
+    margin-bottom: 15px;
+}
+
+input:focus,
+select:focus{
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56,189,248,0.3);
+}
+
+/* AUTORIZACIÓN PADRES */
+#autorizacionPadres{
+    background: rgba(255,255,255,0.03);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button{
+        width: 90%;
+        min-width: auto;
+    }
+
+}
+    </style>
+</body>
+</html>

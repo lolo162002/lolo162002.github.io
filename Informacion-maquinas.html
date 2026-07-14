@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información de las máquinas</title>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: .3s;
+}
+
+nav a:hover{
+    color: #38bdf8;
+}
+
+/* TÍTULO */
+h1{
+    font-size: 3rem;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+/* BOTONES */
+button{
+    display: block;
+    width: 320px;
+    margin: 15px auto;
+    padding: 15px;
+    background: linear-gradient(135deg,#38bdf8,#2563eb);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(56,189,248,.3);
+}
+
+/* SWEET ALERT */
+.swal-modal{
+    background: #1e293b;
+    border-radius: 20px;
+}
+
+.swal-title{
+    color: #38bdf8;
+    font-size: 24px;
+}
+
+.swal-text{
+    color: white;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.swal-button{
+    background: linear-gradient(135deg,#38bdf8,#2563eb);
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.swal-button:hover{
+    background: #2563eb !important;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    button{
+        width: 90%;
+    }
+}
+    </style>
+
+<script>
+
+function EjerciciosEspalda(){
+    swal(
+        "EJERCICIOS DE ESPALDA\n\n" +
+        "1. Dominadas\n" +
+        "2. Jalón al pecho\n" +
+        "3. Remo con barra\n" +
+        "4. Remo con mancuerna\n" +
+        "5. Remo en máquina\n" +
+        "6. Peso muerto\n" +
+        "7. Pullover en polea\n" +
+        "8. Jalón con agarre estrecho\n" +
+        "9. Remo en polea baja\n" +
+        "10. Hiperextensiones"
+    );
+}
+
+function EjerciciosPecho(){
+    swal(
+        "EJERCICIOS DE PECHO\n\n" +
+        "1. Press de banca\n" +
+        "2. Press inclinado\n" +
+        "3. Press declinado\n" +
+        "4. Aperturas con mancuernas\n" +
+        "5. Peck Deck\n" +
+        "6. Cruces en polea\n" +
+        "7. Flexiones\n" +
+        "8. Press con mancuernas\n" +
+        "9. Fondos para pecho\n" +
+        "10. Press en máquina"
+    );
+}
+
+function EjerciciosBiceps(){
+    swal(
+        "EJERCICIOS DE BÍCEPS\n\n" +
+        "1. Curl con barra\n" +
+        "2. Curl alterno\n" +
+        "3. Curl martillo\n" +
+        "4. Curl en banco Scott\n" +
+        "5. Curl en polea\n" +
+        "6. Curl concentrado\n" +
+        "7. Curl inclinado\n" +
+        "8. Curl con barra Z\n" +
+        "9. Curl inverso\n" +
+        "10. Curl en máquina"
+    );
+}
+
+function EjerciciosTricepts(){
+    swal(
+        "EJERCICIOS DE TRÍCEPS\n\n" +
+        "1. Jalón en polea\n" +
+        "2. Fondos\n" +
+        "3. Press francés\n" +
+        "4. Extensión con mancuerna\n" +
+        "5. Patada de tríceps\n" +
+        "6. Press cerrado\n" +
+        "7. Extensión con cuerda\n" +
+        "8. Rompecráneos\n" +
+        "9. Extensión unilateral\n" +
+        "10. Máquina de tríceps"
+    );
+}
+
+function EjerciciosAbdominales(){
+    swal(
+        "EJERCICIOS DE ABDOMINALES\n\n" +
+        "1. Crunch\n" +
+        "2. Elevación de piernas\n" +
+        "3. Plancha\n" +
+        "4. Bicicleta abdominal\n" +
+        "5. Mountain Climbers\n" +
+        "6. Crunch inverso\n" +
+        "7. Toques al talón\n" +
+        "8. Abdominales en polea\n" +
+        "9. Russian Twist\n" +
+        "10. Rueda abdominal"
+    );
+}
+
+function EjerciciosPiernas(){
+    swal(
+        "EJERCICIOS DE PIERNAS\n\n" +
+        "1. Sentadilla\n" +
+        "2. Prensa\n" +
+        "3. Zancadas\n" +
+        "4. Peso muerto rumano\n" +
+        "5. Extensión de cuádriceps\n" +
+        "6. Curl femoral\n" +
+        "7. Hip Thrust\n" +
+        "8. Gemelos de pie\n" +
+        "9. Sentadilla búlgara\n" +
+        "10. Abductores en máquina"
+    );
+}
+
+function EjerciciosHombros(){
+    swal(
+        "EJERCICIOS DE HOMBROS\n\n" +
+        "1. Press militar\n" +
+        "2. Elevaciones laterales\n" +
+        "3. Elevaciones frontales\n" +
+        "4. Pájaros\n" +
+        "5. Press Arnold\n" +
+        "6. Encogimientos\n" +
+        "7. Face Pull\n" +
+        "8. Remo al mentón\n" +
+        "9. Press en máquina\n" +
+        "10. Elevaciones en polea"
+    );
+}
+
+</script>
+
+<nav>
+    <a href="inicio.html">🏠 Inicio</a>
+    <a href="Planes.html">💸 Planes</a>
+    <a href="Ubicaciones.html">📍 Ubicaciones</a>
+    <a href="Clases-Funcionamiento.html">🏫 Clases de Funcionamiento</a>
+    <a href="Clases-Boxeo.html">🥊 Clases de Boxeo</a>
+    <a href="Informacion-maquinas.html">📋 Información de las máquinas</a>
+</nav>
+
+<h1>Información de las máquinas</h1>
+
+<button onclick="EjerciciosEspalda()">Espalda</button>
+
+<button onclick="EjerciciosPecho()">Pecho</button>
+
+<button onclick="EjerciciosBiceps()">Bíceps</button>
+
+<button onclick="EjerciciosTricepts()">Tríceps</button>
+
+<button onclick="EjerciciosAbdominales()">Abdominales</button>
+
+<button onclick="EjerciciosPiernas()">Piernas</button>
+
+<button onclick="EjerciciosHombros()">Hombros</button>
+
+</body>
+</html>

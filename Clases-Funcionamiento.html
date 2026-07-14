@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clases-Funcionales</title>
+    <style>
+       *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: #0f172a;
+    color: white;
+    line-height: 1.6;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVBAR */
+nav{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: rgba(255,255,255,0.05);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #38bdf8;
+}
+
+/* TITULOS */
+h1{
+    color: #38bdf8;
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+h2{
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+h3{
+    color: #ef4444;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+/* PÁRRAFOS */
+p{
+    color: #cbd5e1;
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+/* TARJETAS */
+.explicacion,
+.horarios{
+    max-width: 850px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.explicacion p,
+.horarios p,
+.horarios p2{
+    color: #e2e8f0;
+    line-height: 2;
+}
+
+/* AVISO */
+p3{
+    color: #f87171;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* BOTÓN */
+button{
+    display: block;
+    margin: 30px auto;
+    background: linear-gradient(135deg,#38bdf8,#2563eb);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(56,189,248,.35);
+}
+
+/* FORMULARIO */
+form{
+    max-width: 700px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+form h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label{
+    font-weight: bold;
+    color: white;
+}
+
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    background: #1e293b;
+    color: white;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus{
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 10px rgba(56,189,248,.3);
+}
+
+input[type="submit"]{
+    background: linear-gradient(135deg,#38bdf8,#2563eb);
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover{
+    transform: scale(1.02);
+    box-shadow: 0 10px 20px rgba(56,189,248,.35);
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    nav{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .explicacion,
+    .horarios,
+    form{
+        width: 95%;
+    }
+
+    button{
+        width: 90%;
+    }
+}
+    </style>
+</head>
+<body>
+    <script>
+        function Apuntarse() {
+
+    // Evita crear el formulario varias veces
+    if (document.getElementById("formulario")) {
+        return;
+    }
+
+    let formulario = document.createElement("form");
+    formulario.id = "formulario";
+
+    formulario.innerHTML = `
+        <h2>Formulario de inscripción</h2>
+
+        <label>Nombre:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Apellidos:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Correo electrónico:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Teléfono:</label><br>
+        <input type="tel" required><br><br>
+
+        <label>Elige un día:</label><br>
+        <select required>
+            <option>Lunes</option>
+            <option>Miércoles</option>
+            <option>Viernes</option>
+        </select><br><br>
+
+        <input type="submit" value="Apuntarme">
+    `;
+
+    formulario.onsubmit = function(event) {
+        event.preventDefault();
+        alert("¡Te has apuntado correctamente a la clase!");
+        formulario.remove();
+    };
+
+    document.body.appendChild(formulario);
+}
+    </script>
+    <nav>
+        <a href="inicio.html">🏠 Inicio</a>
+        <a href="Planes.html">💸 Planes</a>
+        <a href="Ubicaciones.html">📍 Ubicaciones</a>
+        <a2 href="Clases-Funcionamiento.html">🏫 Clases de Funcionamiento</a2>
+        <a href="Clases-Boxeo.html">🥊 Clases de Boxeo</a>
+        <a href="Informacion-maquinas.html">📋 Información de las máquinas</a>
+    </nav>
+
+    <h1>Clases Funcionales</h1>
+    <p>Las clases funcionales te tienes que apuntar mediante la aplicación o llendo fisicamente al gimnasio</p>
+    <div class="explicacion">
+        <h2>¿Que hacemos en las clases funcionales?</h2>
+        <p>
+            ✔ Calentamiento general del cuerpo <br>
+            ✔ Corremos durante 1 hora total en la clase divididos  en tramos <br>
+            ✔ Hacemos ejercicios de musculación con cuerdas y maquinas <br>
+            ✔ Hacemos ejercicios para perder grasa y la parte abdominal <br>
+        </p>
+    </div>
+    <div class="horarios">
+        <h2>Horarios de las clases funcionales</h2>
+        <p>
+           <p3>✔ Entre semana: <br><br> </p3>
+                 ✔ Lunes de 17:00 a las 18:30 <br>
+                 ✔ Miercoles de  17:00 a las 18:30 <br>
+                 ✔ Viernes de 17:00 a las 18:30 <br>
+        </p>
+
+        <p2>
+            <p3>✔ Festivos: <br><br> </p3>
+                 ✔ Los festivos que abra el gimnasio sería de 8:00 a 9:30 <br>
+                 ✔ Los festivos que no se abra se cambiaran las clases a otros días <br>
+            
+        </p2>
+        <br><br>
+        
+    </div>
+       
+    <h3>AVISO:</h3>
+        <p3>
+            🚫 Para cancelar las clases tiene que ser 2 horas como mínimo de antelación 🚫
+        </p3>
+
+        <br><br>
+        <button onclick="Apuntarse()">¡Dale Click para apuntarte!</button>
+</body>
+</html>
